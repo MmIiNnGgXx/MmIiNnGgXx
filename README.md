@@ -3,13 +3,23 @@
 **数据科学与大数据技术** · 2026.09 毕业 · 坐标厦门
 求职方向：数据 / 自动化 / AI 应用
 
-> 少做空壳，多留证据。下面的仓库全部可直接运行，且带自检脚本，输赢都能复现。
+[综合作品集](https://mmiinnggxx.github.io/personal-website/portfolio-2026/) · [交互作品](https://mmiinnggxx.github.io/personal-website/) · [浏览器对账演示](https://mmiinnggxx.github.io/personal-website/portfolio-2026/data/)
+
+## 最近的游戏原型
+
+| [逆光线 · SUNSHIFT](https://mmiinnggxx.github.io/sunshift-run/) | [穹落 · AEROFALL](https://mmiinnggxx.github.io/aerofall-fps/) |
+| --- | --- |
+| [![跨海桥上贴车超越](https://mmiinnggxx.github.io/sunshift-run/gameplay.jpg)](https://mmiinnggxx.github.io/sunshift-run/) | [![在空港迎战母机](https://mmiinnggxx.github.io/aerofall-fps/gameplay.jpg)](https://mmiinnggxx.github.io/aerofall-fps/) |
+| 公路计时赛。留电回拨，或超频冲线。 | 第一人称射击。逆流反弹，解开护盾。 |
+| [键盘或触屏试玩](https://mmiinnggxx.github.io/sunshift-run/) · [仓库](https://github.com/MmIiNnGgXx/sunshift-run) | [电脑键鼠试玩](https://mmiinnggxx.github.io/aerofall-fps/) · [仓库](https://github.com/MmIiNnGgXx/aerofall-fps) |
+
+[实机短片与设计记录](https://mmiinnggxx.github.io/personal-website/portfolio-2026/#games) · 使用 Three.js、WebGL 2 和 Web Audio，AI 辅助开发。
 
 ## 仓库地图
 
 | 仓库 | 一句话 | 状态 |
 |---|---|---|
-| [personal-website](https://github.com/MmIiNnGgXx/personal-website) | 作品集首页 · AI 四子棋（Minimax + Alpha-Beta 剪枝，实时局势分析） | 🟢 Pages 在线 |
+| [personal-website](https://github.com/MmIiNnGgXx/personal-website) | 综合作品集、游戏原型、AI 四子棋与数据对账演示 | 🟢 Pages 在线 |
 | [data-monitor](https://github.com/MmIiNnGgXx/data-monitor) | 数据监控与告警：配置化采集任意数据源，变化即推送企业微信 / 钉钉 / 邮件 | 🟢 CI 全绿 |
 | [sheet-butler](https://github.com/MmIiNnGgXx/sheet-butler) | 表格管家：Excel/CSV 合并·拆分·对账·清洗·汇总，含网页版 | 🟢 105 项自检 |
 | [file-workshop](https://github.com/MmIiNnGgXx/file-workshop) | 文件工坊：批量重命名·归档·去重·替换·清单，先预览后动手 | 🟢 39 项自检 |
@@ -32,4 +42,4 @@
 
 ## 联系方式
 
-📫 简历与联系方式见 [personal-website](https://github.com/MmIiNnGgXx/personal-website)。
+[查看作品集与联系方式](https://mmiinnggxx.github.io/personal-website/portfolio-2026/#contact)
